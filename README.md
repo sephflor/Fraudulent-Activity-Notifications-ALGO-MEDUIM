@@ -1,1 +1,1 @@
-# Fraudulent-Activity-Notifications-ALGO-MEDUIM
+# Fraudulent-Activity-Notifications-ALGO-MEDUIM.The program maintains a frequency array of the trailing d expenditures to efficiently compute the median, then checks if today’s expenditure is at least twice that median, counting such notifications over the whole period.
